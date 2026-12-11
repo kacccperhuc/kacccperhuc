@@ -8,7 +8,7 @@
     </td>
     <td valign="top" width="33%">
       <h3>Systems &amp; Tools</h3>
-      <img src="https://skillicons.dev/icons?i=windows,linux,&perline=3" />
+      <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu&perline=3" />
     </td>
   </tr>
 </table>
