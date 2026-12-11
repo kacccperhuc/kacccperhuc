@@ -4,7 +4,7 @@
   <tr>
     <td valign="top" width="33%">
       <h3>Languages &amp; scripts</h3>
-      <img src="https://skillicons.dev/icons?i=py,scala,bash,powershell&perline=4" />
+      <img src="https://skillicons.dev/icons?i=html5,css,php,powershell&perline=4" />
     </td>
     <td valign="top" width="33%">
       <h3>Systems &amp; Tools</h3>
